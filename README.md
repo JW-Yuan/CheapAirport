@@ -57,18 +57,15 @@
 
 ## 3. 一分机场
 
-![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square) ![直连](https://img.shields.io/badge/%E7%9B%B4%E8%BF%9E-64748b?style=flat-square)
+![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square)
 
 - **注册链接**：[注册](https://xn--4gqx1hgtfdmt.com/#/register?code=KYDT6UFA)
 - **最低月付**：2 元/月 / 100GB
 - **最低不限时套餐**：11.88 元 / 100GB
-- **免费试用**：待核实
-- **每日限额**：总配额的 20% / 日（100GB 档为 20GB/日）
-- **设备限制（入门月付）**：10 台（其他资料称不限设备，待核实）
-- **流量倍率 / 限速**：部分节点 0.1 倍；标称最高 20Gbps，非实测
-- **节点地区**：香港、台湾、日本、美国等
-- **运营时间**：待核实
-- **其他限制**：禁止分享的条款待核实
+- **每日限额**：套餐总流量的 20%（100GB 档为 20GB/日），超额后凌晨 0 点恢复
+- **设备限制**：最低月付及最低不限时套餐均为 10 台，超出后需重新导入订阅
+- **标称带宽**：最高 20Gbps（非实测）
+- **其他限制**：仅限个人使用，禁止滥用分享；月付每 30 天自动重置流量。
 
 ### 实际测试
 
