@@ -1,13 +1,14 @@
-# AirportTest
+# CheapAirport
 
 低价机场个人测评，记录套餐价格、使用限制、节点信息及实际使用体验。
 
 ## 1. 吹雪云
 
+![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square)
+
 - **注册链接**：[注册](https://xn--9kqs1lo79d.com/#/register?code=fdQfkTnl)
 - **最低月付 / 月流量**：2 元/月 / 128GB
 - **最低不限时套餐**：18.80 元 / 888GB
-- **计费方式**：周期 + 不限时
 - **每日流量限制**：待核实
 - **同时在线设备（入门月付）**：8 台（另有资料称 10 台，待核实）
 - **流量倍率 / 限速**：通常 1 倍；限速待核实
@@ -27,10 +28,11 @@
 
 ## 2. 良心云
 
+![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square)
+
 - **注册链接**：[注册](https://xn--9kqz23b19z.com/#/register?code=eF7HMlpw)
 - **最低月付 / 月流量**：2 元/月 / 100GB
 - **最低不限时套餐**：21 元 / 1000GB
-- **计费方式**：周期 + 不限时
 - **每日流量限制**：待核实
 - **同时在线设备（入门月付）**：8 台
 - **流量倍率 / 限速**：1 倍；入门档限速待核实
@@ -50,10 +52,11 @@
 
 ## 3. 一分机场
 
+![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square)
+
 - **注册链接**：[注册](https://xn--4gqx1hgtfdmt.com/#/register?code=KYDT6UFA)
 - **最低月付 / 月流量**：2 元/月 / 100GB
 - **最低不限时套餐**：11.88 元 / 100GB
-- **计费方式**：周期 + 不限时
 - **每日流量限制**：总配额的 20% / 日（100GB 档为 20GB/日）
 - **同时在线设备（入门月付）**：10 台（其他资料称不限设备，待核实）
 - **流量倍率 / 限速**：部分节点 0.1 倍；标称最高 20Gbps，非实测
@@ -79,10 +82,11 @@
 
 ## 4. 赔钱机场
 
+![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square)
+
 - **注册链接**：[注册](https://dash.pqjc.site/register?code=FMrTfe9v&cover=sfw)
 - **最低月付 / 月流量**：1.50 元/月 / 100GB
 - **最低不限时套餐**：18.90 元 / 1000GB
-- **计费方式**：周期 + 不限时
 - **每日流量限制**：近期资料为总配额 20%/日；另有 10% 的历史记录，待核实
 - **同时在线设备（入门月付）**：10 台（历史后台记录）
 - **流量倍率 / 限速**：1、0.1、0.01 倍节点；限速待核实
