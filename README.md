@@ -8,7 +8,7 @@
 
 - Windows / macOS / Linux：[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)
 - Android：[FlClash](https://github.com/chen08209/FlClash)
-- iOS / iPadOS：[Shadowrocket](https://apps.apple.com/app/shadowrocket/id932747118)（付费） / [Clash Mi](https://github.com/KaringX/clashmi)（免费，商店地区限制）
+- iOS / iPadOS：[Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)（付费） / [Clash Mi](https://apps.apple.com/us/app/clash-mi/id6744321968)（免费），需外区 Apple ID（如美区）
 
 ## 1. 吹雪云
 
