@@ -2,9 +2,9 @@
 
 低价机场个人测评，记录套餐价格、使用限制、节点信息及实际使用体验。
 
-## 客户端推荐
+## 代理软件推荐
 
-复制机场订阅链接，导入对应平台的客户端即可。
+复制机场订阅链接，导入对应平台的代理软件即可。
 
 - Windows / macOS / Linux：[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)
 - Android：[FlClash](https://github.com/chen08209/FlClash)
