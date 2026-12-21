@@ -6,10 +6,9 @@
 
 复制机场订阅链接，导入对应平台的客户端即可。
 
-- Windows / macOS：[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)
+- Windows / macOS / Linux：[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)
 - Android：[FlClash](https://github.com/chen08209/FlClash)
-- iOS / iPadOS：[Shadowrocket](https://apps.apple.com/app/shadowrocket/id932747118)（付费，商店地区限制）
-- Linux：[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)
+- iOS / iPadOS：[Shadowrocket](https://apps.apple.com/app/shadowrocket/id932747118)（付费） / [Clash Mi](https://github.com/KaringX/clashmi)（免费，商店地区限制）
 
 ## 1. 吹雪云
 
