@@ -2,6 +2,15 @@
 
 低价机场个人测评，记录套餐价格、使用限制、节点信息及实际使用体验。
 
+## 客户端推荐
+
+复制机场订阅链接，导入对应平台的客户端即可。
+
+- Windows / macOS：[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)
+- Android：[FlClash](https://github.com/chen08209/FlClash)
+- iOS / iPadOS：[Shadowrocket](https://apps.apple.com/app/shadowrocket/id932747118)（付费，商店地区限制）
+- Linux：[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)
+
 ## 1. 吹雪云
 
 ![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square)
