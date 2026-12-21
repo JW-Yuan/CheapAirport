@@ -4,17 +4,14 @@
 
 ## 1. 吹雪云
 
-![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square) ![直连](https://img.shields.io/badge/%E7%9B%B4%E8%BF%9E-64748b?style=flat-square)
+![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square)
 
 - **注册链接**：[注册](https://xn--9kqs1lo79d.com/#/register?code=fdQfkTnl)
 - **最低月付**：2 元/月 / 128GB
 - **最低不限时套餐**：18.80 元 / 888GB
-- **免费试用**：7 天 / 128GB（待核实）
-- **每日限额**：待核实
 - **设备限制**：最低月付及最低不限时套餐均为 8 台
-- **流量倍率 / 限速**：官方宣称无高倍率扣费，实际倍率及限速待核实
-- **节点地区**：香港；其他地区待核实
-- **运营时间**：待核实
+- **流量倍率**：官方宣称无高倍率扣费
+- **节点地区**：新加坡、德国、美国（官方公告提及）
 - **其他限制**：不退款；不限时套餐可叠加，月付与不限时套餐互相覆盖；月付按购买日重置，续费不重置当月流量；每账号仅一条订阅链接。
 
 ### 实际测试
