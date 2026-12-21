@@ -85,18 +85,14 @@
 
 ## 4. 赔钱机场
 
-![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square) ![直连](https://img.shields.io/badge/%E7%9B%B4%E8%BF%9E-64748b?style=flat-square)
+![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square)
 
 - **注册链接**：[注册](https://dash.pqjc.site/register?code=FMrTfe9v&cover=sfw)
-- **最低月付**：1.50 元/月 / 100GB
-- **最低不限时套餐**：18.90 元 / 1000GB
-- **免费试用**：待核实
-- **每日限额**：近期资料为总配额 20%/日；另有 10% 的历史记录，待核实
-- **设备限制（入门月付）**：10 台（历史后台记录）
-- **流量倍率 / 限速**：1、0.1、0.01 倍节点；限速待核实
-- **节点地区**：香港、台湾、日本、新加坡、美国（历史节点清单）
-- **运营时间**：待核实
-- **其他限制**：部分端口受限（历史资料）；流媒体解锁不稳定
+- **最低月付**：1.50 元/月 / 100GB（特惠价）
+- **最低不限时套餐**：18.90 元 / 1000GB（特惠价）
+- **设备限制**：最低月付及最低不限时套餐均为 10 台
+- **流量倍率**：包含 0.1 倍率福利下载节点
+- **限速**：官方宣称不限制下载速度
 
 ### 实际测试
 
