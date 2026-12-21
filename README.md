@@ -7,7 +7,7 @@
 复制机场订阅链接，导入对应平台的代理软件即可。
 
 - Windows / macOS / Linux：[Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev)
-- Android：[FlClash](https://github.com/chen08209/FlClash)
+- Android：[Clash Meta for Android](https://github.com/MetaCubeX/ClashMetaForAndroid/releases)
 - iOS / iPadOS：[Shadowrocket](https://apps.apple.com/us/app/shadowrocket/id932747118)（付费） / [Clash Mi](https://apps.apple.com/us/app/clash-mi/id6744321968)（免费），需外区 Apple ID（如美区）
 
 ## 1. 吹雪云
