@@ -34,8 +34,6 @@
 - **GitHub / SSH**：待测
 - **测试日期**：—
 
-**资料来源**：[套餐与规则（2026-12-05）](https://github.com/modporbme/chuixueyun)、[2026-12-02 公开资料](https://jichanghub.net/airports/chuixue/)、[2026-09 第三方测评](https://github.com/On-aroll/airport-reviews/blob/main/airport-reviews/2026-09-%E5%AD%A6%E7%94%9F%E5%85%9A%E6%9C%BA%E5%9C%BA%E5%AF%B9%E6%AF%94/README.md)。
-
 ## 2. 良心云
 
 - **注册链接**：[注册](https://xn--9kqz23b19z.com/#/register?code=eF7HMlpw)
@@ -63,8 +61,6 @@
 - **Claude**：待测
 - **GitHub / SSH**：待测
 - **测试日期**：—
-
-**资料来源**：[套餐、设备限制与 AI 说明](https://openmead.com/services/network/liangxinyun/)、[节点地区（2026-12-02）](https://jichanghub.net/airports/liangxin/)。
 
 ## 3. 一分机场
 
@@ -100,8 +96,6 @@
 - **GitHub / SSH**：待测
 - **说明**：未记录具体节点及延迟，实时流量读数不等同于线路最大测速带宽。
 
-**资料来源**：[套餐及节点测评](https://jichangclub.com/yifenjichang-review/)、[公开资料](https://jichanghub.net/airports/yifen/)。
-
 ## 4. 赔钱机场
 
 - **注册链接**：[注册](https://dash.pqjc.site/register?code=FMrTfe9v&cover=sfw)
@@ -129,5 +123,3 @@
 - **Claude**：待测
 - **GitHub / SSH**：待测
 - **测试日期**：—
-
-**资料来源**：[历史后台套餐及节点记录](https://www.jichangtuijian.live/pianyijichang/peiqianjichang)、[2026-12-02 公开资料](https://jichanghub.net/airports/peiqian/)、[2026-09 第三方测评（日限记录存在差异）](https://github.com/On-aroll/airport-reviews/blob/main/airport-reviews/2026-09-%E5%AD%A6%E7%94%9F%E5%85%9A%E6%9C%BA%E5%9C%BA%E5%AF%B9%E6%AF%94/README.md)。
