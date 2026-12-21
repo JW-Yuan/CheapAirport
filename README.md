@@ -31,18 +31,14 @@
 
 ## 2. 良心云
 
-![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square) ![直连](https://img.shields.io/badge/%E7%9B%B4%E8%BF%9E-64748b?style=flat-square)
+![周期](https://img.shields.io/badge/%E5%91%A8%E6%9C%9F-64748b?style=flat-square) ![不限时](https://img.shields.io/badge/%E4%B8%8D%E9%99%90%E6%97%B6-2ea44f?style=flat-square)
 
 - **注册链接**：[注册](https://xn--9kqz23b19z.com/#/register?code=eF7HMlpw)
 - **最低月付**：2 元/月 / 100GB
 - **最低不限时套餐**：21 元 / 1000GB
-- **免费试用**：待核实
-- **每日限额**：待核实
-- **设备限制（入门月付）**：8 台
-- **流量倍率 / 限速**：1 倍；入门档限速待核实
-- **节点地区**：香港、日本、新加坡、韩国、澳大利亚、美国等
-- **运营时间**：待核实
-- **其他限制**：设备数随档位变化；不退款（第三方记录）
+- **设备限制**：最低月付及最低不限时套餐均为 8 台
+- **流量倍率 / 限速**：官方标称所有节点 1 倍，最低月付及最低不限时套餐带宽最高 1Gbps（非实测）
+- **其他限制**：不支持退换；相同周期套餐可续期，不同周期套餐互相覆盖；不限时套餐可叠加，与周期套餐互相覆盖；月付按月重置流量。
 
 ### 实际测试
 
